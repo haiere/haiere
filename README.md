@@ -1,59 +1,21 @@
-<div align="center">
+ <div align="center">
 
-<a href="https://hajir.is-a.dev/">
-  <img
-    src="./ayano-banner.png"
-    width="100%"
-    alt="Ayano Kimishima anime banner"
-  />
+<a href="https://github.com/haiere">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2f81f7&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Hajir%20Muhaajir" alt="Hello! I'm Hajir Muhaajir" />
 </a>
 
 <br />
-<br />
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=6D4AFF&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Hajir+Muhaajir;Frontend+Developer;Open-Source+Builder;Privacy+Enthusiast;Claude+Vibecoder;Quietly+building+useful+things"
-  alt="Typing SVG animation"
-/>
-
-<p>
-  <strong>Frontend Developer · Open-Source Builder · Privacy Enthusiast</strong>
-</p>
-
-<p>
-  Building useful things quietly, with curiosity, precision, and a little Ayano energy.
-</p>
-
-<p>
-  <a href="https://github.com/haiere">
-    <img src="https://img.shields.io/badge/GitHub-haiere-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://hajir.is-a.dev/">
-    <img src="https://img.shields.io/badge/Website-hajir.is--a.dev-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Personal website" />
-  </a>
-  <a href="mailto:isthajir@proton.me">
-    <img src="https://img.shields.io/badge/Email-Proton_Mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://x.com/haierehere">
-    <img src="https://img.shields.io/badge/X-@haierehere-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-</p>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=haiere&label=Profile%20Views&color=6D4AFF&style=for-the-badge" alt="Profile views" />
-</p>
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=header&text=&fontSize=0"
-  width="100%"
-  alt="Header wave"
+  src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=ff9bce&center=true&vCenter=true&width=900&height=44&lines=Professional%20Claude%20Vibecoder;Quietly%20building%20simple%2C%20useful%2C%20and%20privacy-first%20web%20tools."
+  alt="Typing headlines"
 />
 
 </div>
 
 ---
 
-## About Me
+### 🚀 About Me
 
 > Quietly building simple, useful, and privacy-first web tools.
 
@@ -61,15 +23,14 @@
   <img src="https://img.shields.io/badge/Hajir_is_a_professional-Claude_Vibecoder-00C7B7?style=flat-square&logoColor=white" alt="Hajir is a professional Claude Vibecoder" />
 </p>
 
-I'm a frontend-focused developer and open-source builder from Indonesia. I'm interested in browser-native tools, privacy, artificial intelligence, digital media, and music technology.
-
+I'm a frontend-focused developer and open-source builder from Indonesia. I'm interested in browser-native tools, privacy, artificial intelligence, digital media, and music technology.  
 I enjoy creating small, focused projects that are easy to use, easy to understand, and respectful of the people who use them.
 
-- Building browser-based tools and personal web projects
-- Exploring JavaScript, AI, privacy, and digital media
-- Making music, audio tools, lyrics, and creative technology
-- Reach me at [isthajir@proton.me](mailto:isthajir@proton.me)
-- Everything I've built lives at [hajir.is-a.dev](https://hajir.is-a.dev/)
+- 🛠️ Building browser-based tools and personal web projects
+- 🧠 Exploring JavaScript, AI, privacy, and digital media
+- 🎵 Making music, audio tools, lyrics, and creative technology
+- 📬 Reach me at [isthajir@proton.me](mailto:isthajir@proton.me)
+- 🌐 Everything I've built lives at [hajir.is-a.dev](https://hajir.is-a.dev/)
 
 ---
 
@@ -104,39 +65,22 @@ I enjoy creating small, focused projects that are easy to use, easy to understan
 
 ---
 
-## Tech Stack
+### 🛠️ Tech Stack
 
 <p align="center">
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-  <img src="https://skillicons.dev/icons?i=html" alt="HTML" />
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-  <img src="https://skillicons.dev/icons?i=css" alt="CSS" />
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-  <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" />
-</a>
-<a href="https://git-scm.com/">
-  <img src="https://skillicons.dev/icons?i=git" alt="Git" />
-</a>
-<a href="https://github.com/">
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-</a>
-<a href="https://www.linux.org/">
-  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
-</a>
-
-</p>
-
-<p align="center">
-  <code>HTML</code>
-  <code>CSS</code>
-  <code>JavaScript</code>
-  <code>Git</code>
-  <code>GitHub</code>
-  <code>Linux</code>
-  <code>Web APIs</code>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
 > [!NOTE]
@@ -144,7 +88,7 @@ I enjoy creating small, focused projects that are easy to use, easy to understan
 
 ---
 
-## Hajir Studio
+## 🎨 Hajir Studio
 
 <p align="center">
   <a href="https://hajir.is-a.dev/">
@@ -197,31 +141,7 @@ I enjoy creating small, focused projects that are easy to use, easy to understan
 
 ---
 
-## Open-Source Toolbox
-
-<pre>
-haiere@github:~$ toolbox --list
-</pre>
-
-<picture>
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/stack?username=haiere&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202972155%3Fu%3D9df4f7567e186b4a021216f578bdfc3104c24015%26v%3D4&style=terminal&v=oss-stack-1&mode=light"
-  />
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://www.gitskins.com/api/section/stack?username=haiere&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202972155%3Fu%3D9df4f7567e186b4a021216f578bdfc3104c24015%26v%3D4&style=terminal&v=oss-stack-1&mode=dark"
-  />
-  <img
-    src="https://www.gitskins.com/api/section/stack?username=haiere&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202972155%3Fu%3D9df4f7567e186b4a021216f578bdfc3104c24015%26v%3D4&style=terminal&v=oss-stack-1&mode=dark"
-    width="100%"
-    alt="Hajir Muhaajir open-source technology toolbox"
-  />
-</picture>
-
----
-
-## Featured Projects
+## 🛠️ Featured Projects
 
 <pre>
 haiere@github:~$ ls ~/projects
@@ -312,7 +232,7 @@ Explore my repositories for experiments, utilities, prototypes, and unfinished i
 
 ---
 
-## AI and Interactive Projects
+## 🤖 AI and Interactive Projects
 
 <table>
 <tr>
@@ -323,10 +243,7 @@ Explore my repositories for experiments, utilities, prototypes, and unfinished i
 An AI chatbot for conversations, ideas, practical questions, and everyday workflows.
 
 <a href="https://hajir.is-a.dev/raia-ai">
-  <img
-    src="https://img.shields.io/badge/Launch_Raia-00C7B7?style=for-the-badge&logoColor=white"
-    alt="Launch Raia"
-  />
+  <img src="https://img.shields.io/badge/Launch_Raia-00C7B7?style=for-the-badge&logoColor=white" alt="Launch Raia" />
 </a>
 
 </td>
@@ -337,10 +254,7 @@ An AI chatbot for conversations, ideas, practical questions, and everyday workfl
 A thoughtful AI companion for creative conversations, reflection, and everyday ideas.
 
 <a href="https://hajir.is-a.dev/kirana">
-  <img
-    src="https://img.shields.io/badge/Meet_Kirana-101827?style=for-the-badge&logoColor=white"
-    alt="Meet Kirana"
-  />
+  <img src="https://img.shields.io/badge/Meet_Kirana-101827?style=for-the-badge&logoColor=white" alt="Meet Kirana" />
 </a>
 
 </td>
@@ -349,7 +263,7 @@ A thoughtful AI companion for creative conversations, reflection, and everyday i
 
 ---
 
-## Browser Games
+## 🕹️ Browser Games
 
 Small games that run directly in the browser, with no installation or login.
 
@@ -358,18 +272,14 @@ Small games that run directly in the browser, with no installation or login.
 <td width="50%" valign="top">
 
 ### Chess
-
-A classic chess experience for casual games and quiet practice.
-
+A classic chess experience for casual games and quiet practice.  
 [Play Chess](https://hajir.is-a.dev/chess)
 
 </td>
 <td width="50%" valign="top">
 
 ### Loveyou
-
-A small interactive page designed as a warm digital gift.
-
+A small interactive page designed as a warm digital gift.  
 [Open Loveyou](https://hajir.is-a.dev/loveyou)
 
 </td>
@@ -378,18 +288,14 @@ A small interactive page designed as a warm digital gift.
 <td width="50%" valign="top">
 
 ### Orbit Weaver
-
-Guide a ship along orbital paths while navigating passing stars.
-
+Guide a ship along orbital paths while navigating passing stars.  
 [Play Orbit Weaver](https://hajir.is-a.dev/gm/games/orbit-weaver)
 
 </td>
 <td width="50%" valign="top">
 
 ### Starfall
-
-Catch falling stars in a quick and lightweight browser arcade game.
-
+Catch falling stars in a quick and lightweight browser arcade game.  
 [Play Starfall](https://hajir.is-a.dev/gm/games/starfall)
 
 </td>
@@ -398,37 +304,23 @@ Catch falling stars in a quick and lightweight browser arcade game.
 
 <p align="center">
   <a href="https://hajir.is-a.dev/gm">
-    <img
-      src="https://img.shields.io/badge/Browse_all_games-00C7B7?style=for-the-badge&logoColor=white"
-      alt="Browse all games"
-    />
+    <img src="https://img.shields.io/badge/Browse_all_games-00C7B7?style=for-the-badge&logoColor=white" alt="Browse all games" />
   </a>
 </p>
 
 ---
 
-## Music
+## 🎵 Music
 
-Music is another way I explore ideas.
-
-I write songs, experiment with sound, and build simple music experiences for studying, coding, relaxing, and spending time with your thoughts.
-
-### Signature Music
-
-A lightweight browser music player for listening to selected tracks, with no account needed.
+Music is another way I explore ideas. I write songs, experiment with sound, and build simple music experiences for studying, coding, relaxing, and spending time with your thoughts.
 
 - Runs directly in the browser
-- Simple playback controls
-- Adjustable volume
-- No login required
-- No unnecessary server dependency
+- Simple playback controls & adjustable volume
+- No login required or unnecessary server dependency
 
 <p align="center">
   <a href="https://signature-music.vercel.app">
-    <img
-      src="https://img.shields.io/badge/Listen_to_the_music-00C7B7?style=for-the-badge&logoColor=white"
-      alt="Listen to the music"
-    />
+    <img src="https://img.shields.io/badge/Listen_to_the_music-00C7B7?style=for-the-badge&logoColor=white" alt="Listen to the music" />
   </a>
 </p>
 
@@ -437,234 +329,105 @@ A lightweight browser music player for listening to selected tracks, with no acc
 
 <br />
 
-```bash
-git clone https://github.com/haiere/haiere.github.io.git
+git clone [https://github.com/haiere/haiere.github.io.git](https://github.com/haiere/haiere.github.io.git)
 cd haiere.github.io
 python3 -m http.server 8000
-```
 
-Then open `http://localhost:8000` in your browser.
-
+Then open http://localhost:8000 in your browser.
 </details>
-
----
-
-## Design Philosophy
-
+💡 Design Philosophy
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### Privacy by Default
-
-- Process data locally whenever possible
-- Avoid unnecessary uploads
-- No forced accounts
-- No hidden tracking
-- No unnecessary telemetry
-
+Privacy by Default
+ * Process data locally whenever possible
+ * Avoid unnecessary uploads
+ * No forced accounts & hidden tracking
 </td>
 <td width="50%" valign="top">
-
-### Simple by Design
-
-- Plain HTML, CSS, and JavaScript
-- Minimal dependencies
-- Clear documentation
-- Easy to fork and modify
-- Focused user experiences
-
+Simple by Design
+ * Plain HTML, CSS, and JavaScript
+ * Minimal dependencies
+ * Clear documentation & clean UI
 </td>
 </tr>
 </table>
-
----
-
-## Ayano Mode
-
+🌸 Ayano Mode
 <p align="center">
-  <img
-    src="https://media.tenor.com/8Kf7N7j0L7AAAAAC/anime-girl-anime.gif"
-    width="280"
-    alt="Anime character reaction"
-  />
+<img src="https://media.tenor.com/8Kf7N7j0L7AAAAAC/anime-girl-anime.gif" width="280" alt="Anime character reaction" />
 </p>
-
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=00C7B7&center=true&vCenter=true&width=600&lines=Quiet.+Precise.+Reliable.;Less+noise.+More+focus.;Small+details.+Clean+results.;Build+quietly.+Ship+consistently."
-    alt="Ayano mode typing animation"
-  />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=00C7B7&center=true&vCenter=true&width=600&lines=Quiet.+Precise.+Reliable.;Less+noise.+More+focus.;Small+details.+Clean+results.;Build+quietly.+Ship+consistently." alt="Ayano mode typing animation" />
 </p>
-
----
-
-## GitHub Activity
-
+📊 GitHub Stats & Contributions
 <pre>
 haiere@github:~$ git log --oneline
 </pre>
-
 <div align="center">
-
 <br />
+<p align="center">
+<img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=haiere&show_icons=true&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+<img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=haiere&layout=compact&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+</p>
 <br />
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs?username=haiere&layout=compact&theme=tokyonight&hide_border=true&locale=en&show_icons=true&card_width=450"
-  alt="Most used programming languages"
-/>
-
-<img
-  src="https://github-readme-stats.vercel.app/api?username=haiere&show_icons=true&theme=tokyonight&hide_border=true&locale=en&card_width=450"
-  alt="Hajir Muhaajir GitHub statistics"
-/>
-
-<br />
-<br />
-
-<img
-  src="https://streak-stats.demolab.com/?user=haiere&theme=tokyonight&hide_border=true&locale=en"
-  alt="Hajir Muhaajir GitHub contribution streak"
-/>
-
+<img src="https://streak-stats.demolab.com/?user=haiere&theme=tokyonight&hide_border=true&locale=en" alt="Hajir Muhaajir contribution streak" />
+<br /><br />
+<img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=haiere&bg_color=00000000&color=2f81f7&line=2f81f7&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </div>
-
----
-
-## Contribution Trail
-
-<picture>
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/heatmap?username=haiere&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202972155%3Fu%3D9df4f7567e186b4a021216f578bdfc3104c24015%26v%3D4&v=oss-heatmap-1&mode=light"
-  />
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://www.gitskins.com/api/section/heatmap?username=haiere&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202972155%3Fu%3D9df4f7567e186b4a021216f578bdfc3104c24015%26v%3D4&v=oss-heatmap-1&mode=dark"
-  />
-  <img
-    src="https://www.gitskins.com/api/section/heatmap?username=haiere&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202972155%3Fu%3D9df4f7567e186b4a021216f578bdfc3104c24015%26v%3D4&v=oss-heatmap-1&mode=dark"
-    width="100%"
-    alt="Hajir Muhaajir contribution heatmap"
-  />
-</picture>
-
----
-
-## Find Me Online
-
+💭 Dev Quote
 <p align="center">
-
-<a href="https://x.com/haierehere">
-  <img src="https://img.shields.io/badge/X-@haierehere-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-</a>
-<a href="https://instagram.com/muhaajirere">
-  <img src="https://img.shields.io/badge/Instagram-@muhaajirere-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://www.youtube.com/@hajirstein">
-  <img src="https://img.shields.io/badge/YouTube-@hajirstein-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-</a>
-<a href="https://www.facebook.com/profile.php?id=61550250032396">
-  <img src="https://img.shields.io/badge/Facebook-Hajirstein-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-</a>
-<a href="https://t.me/reregera">
-  <img src="https://img.shields.io/badge/Telegram-@reregera-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-</a>
-<a href="https://discord.com/users/1276865849231413299">
-  <img src="https://img.shields.io/badge/Discord-Hajir-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-</a>
-
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
 </p>
-
----
-
-## Support My Work
-
-<p align="center">
-
-<a href="https://sociabuzz.com/HajirStudio">
-  <img src="https://img.shields.io/badge/Support_on-Sociabuzz-2563EB?style=for-the-badge" alt="Support on Sociabuzz" />
-</a>
-<a href="https://buymeacoffee.com/hajirstudio">
-  <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
-</a>
-
-<br />
-<br />
-
-<sub>
-Your support helps keep these tools free, private, and actively maintained.
-</sub>
-
-</p>
-
----
-
-## Contribute
-
-<pre>
-haiere@github:~$ join --community
-</pre>
-
-If something here is useful, you can contribute by:
-
-- Opening an issue
-- Suggesting a feature
-- Reporting a bug
-- Improving documentation
-- Sharing a project built on top of this work
-- Starting a discussion
-
----
-
 <details>
 <summary><strong>A quote I keep in mind</strong></summary>
-
 <br />
-
-“The only way to do great work is to love what you do.”
-- Steve Jobs
-
-“I have not failed. I’ve just found 10,000 ways that won’t work.”
-- Thomas Edison
-
-“I’m starting with the man in the mirror.”
-- Michael Jackson
-
-“I’ve failed over and over and over again in my life. And that is why I succeed.”
-- Michael Jordan
-
+> “The only way to do great work is to love what you do.” — Steve Jobs
+> “I have not failed. I’ve just found 10,000 ways that won’t work.” — Thomas Edison
+> “I’ve failed over and over and over again in my life. And that is why I succeed.” — Michael Jordan
+> 
 </details>
-
----
-
+🔗 Find Me Online
+<p align="center">
+<a href="https://x.com/haierehere"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://instagram.com/muhaajirere"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://tiktok.com/@hajirstein"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://youtube.com/@hajirstein"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.facebook.com/profile.php?id=61550250032396"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://t.me/reregera"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://discord.com/users/1276865849231413299"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://hajir.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:isthajir@proton.me"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+☕ Support My Work
+<p align="center">
+<a href="https://hajir.is-a.dev/support">
+<img src="https://img.shields.io/badge/Support_on-/Suport-2563EB?style=for-the-badge" alt="Support on Sociabuzz" />
+</a>
+<a href="https://buymeacoffee.com/hajirstudio">
+<img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
+</a>
+<br /><br />
+<sub>Your support helps keep these tools free, private, and actively maintained.</sub>
+</p>
 <div align="center">
-
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&text=&fontSize=0"
-  width="100%"
-  alt="Footer wave"
+src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&text=&fontSize=0"
+width="100%"
+alt="Footer wave"
 />
-
 <a href="https://github.com/haiere">GitHub</a>
-&nbsp;·&nbsp;
+ · 
 <a href="https://hajir.is-a.dev/">Website</a>
-&nbsp;·&nbsp;
+ · 
 <a href="mailto:isthajir@proton.me">Email</a>
-&nbsp;·&nbsp;
+ · 
 <a href="https://sociabuzz.com/HajirStudio">Sociabuzz</a>
-&nbsp;·&nbsp;
+ · 
 <a href="https://buymeacoffee.com/hajirstudio">Buy Me a Coffee</a>
-
-<br />
-<br />
-
+<br /><br />
 <sub>
 Built in public by Hajir Muhaajir<br />
 Quietly inspired by Ayano Kimishima<br />
 RWR is a part of my life. Someday, RWR.
 </sub>
-
 </div>
-	
